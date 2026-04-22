@@ -1,0 +1,13 @@
+So sanh nhanh HQL va Native Query
+
+- Native Query viet truc tiep SQL theo bang/cot trong DB. Doi ten cot hoac doi DB engine la de vo code Java neu query dang hard-code ten cot.
+- HQL viet theo class/field Java (vi du Medicine, expiryDate), khong phai ten bang/cot SQL.
+- HQL de bao tri hon: khi doi mapping bang/cot, minh sua o entity annotation la chinh; query HQL thuong khong can sua het.
+- Native Query linh hoat voi SQL dac thu cua tung DB, nhung doi lai phu thuoc chat vao cau truc DB.
+
+Tai sao HQL an toan hon khi DB thay doi cau hinh?
+
+- Vi HQL bam vao model doi tuong (entity) thay vi schema SQL thuong.
+- ORM (Hibernate) tu map field Java sang cot DB, nen code nghiep vu it bi anh huong boi thay doi ten cot.
+- Ket hop named parameter (:currentDate) giup truyen gia tri an toan, tranh noi chuoi SQL de giam nguy co SQL Injection.
+
